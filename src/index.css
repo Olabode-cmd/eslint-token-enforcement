@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/*
+  Design tokens: the only colors this app may use.
+  `--color-*: initial` removes Tailwind's default palette, so classes like
+  bg-red-500 no longer exist at build time. Only the tokens below generate
+  utilities (bg-brand, text-ink, border-line, ...).
+
+  Values are mirrored in eslint-rules/no-raw-colors.cjs so the lint rule
+  can suggest the nearest token by name.
+*/
+@theme {
+  --color-*: initial;
+  --color-paper: #fafaf7;
+  --color-ink: #18181b;
+  --color-muted: #71717a;
+  --color-line: #e4e4e7;
+  --color-brand: #2563eb;
+  --color-tint: #eef3ff;
+  --color-error: #dc2626;
+  --color-ok: #16a34a;
+}
